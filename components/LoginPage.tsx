@@ -172,7 +172,7 @@ const LoginPage: React.FC = () => {
                     onChange={handleInputChange('email')}
                     className={`w-full pl-12 pr-4 py-3.5 rounded-xl border ${
                       errors.email ? 'border-red-500' : 'border-gray-300'
-                    } focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all`}
+                    } focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all placeholder:text-black`}
                     placeholder="john@example.com"
                   />
                 </div>
